@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Logica basica</title>
+    <link rel="stylesheet" href="Logica.css">
+</head>
+<body>
+    <section>
+        <div class="container">
+            <h1>Exercício de lógica 1</h1>
+            <p>Digite 2 numeros e responderei o maior.</p>
+            <form action="" method="get" id="form" class="form">
+                <legend>Digite qualquer numero</legend>
+                <div class = form-group>
+                    <label for="number1">Primeiro numero</label>
+                    <input type="text" id="number1"  placeholder="0">
+                </div>
+                <div class = form-group>
+                    <label for="number2">Segundo numero</label>
+                    <input type="text" id="number2"  placeholder="0">
+                </div>
+                <div class = form-group>
+                    <button type="submit">Enviar</button>
+                </div>
+                <div id = "resultado" class="resultado"></div>
+            </form>
+        </div>
+    </section>
+        <section>
+        <div class="container">
+            <h1>Exercício de lógica 2</h1>
+            <h2>FizzBuzz</h2>
+            <p>se o numero for divisivel por 3 = fizz</p>
+            <p>se o numero for divisivel por 5 = buzz</p>
+            <p>se o numero for divisivel por 3 e 5 = fizzbuzz</p>
+            <p>se o numero não for divisivel por nenhuma das opções = numero</p>
+            <form action="" method="get" id="fizzbuzz" class="form">
+                <legend>Digite qualquer numero</legend>
+                <div class = form-group>
+                    <input type="text" id="number" placeholder="0">
+                </div>
+                <div class = form-group>
+                    <button type="submit">Enviar</button>
+                </div>
+                <div id = "resultado2" class = "resultado"></div> 
+            </form>
+            <h1>Tabela de respostas</h1>
+            <form actiom = "" method="get" id ="table" class="form">
+                <legend>Ao clicar em "Gerar tabela" você verá a resposta para o FizzBuzz dos numeros entre 1 e 100</legend>
+                <div class = form-group>
+                    <button type="submit">Gerar tabela</button>
+                </div>
+                <div id = "resultado3" class = "resultado">
+                </div> 
+            </form>
+        </div>
+    </section>
+    
+
+    <script src="Logica.Js"></script>
+</body>
+</html>
